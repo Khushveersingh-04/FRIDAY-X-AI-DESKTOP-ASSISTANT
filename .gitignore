@@ -1,0 +1,21 @@
+# Environments
+venv/
+env/
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Application specific
+friday_memory.db
+chroma_db/
+logs/
+*.png
+*.mp3
+
+# OS generated files
+.DS_Store
+Thumbs.db
